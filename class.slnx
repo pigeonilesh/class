@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="class/class.csproj" />
-  <Project Path="class2/class2.csproj" />
+  <Project Path="class/class.csproj" Id="7d1a64e8-c389-4f04-8022-7a7360d7fd8f" />
+  <Project Path="class2/class2.csproj" Id="a9b8f097-cae9-4e40-bb0a-48a6495d7223" />
 </Solution>
