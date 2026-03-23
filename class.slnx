@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="class/class.csproj" />
+  <Project Path="class2/class2.csproj" />
+</Solution>
